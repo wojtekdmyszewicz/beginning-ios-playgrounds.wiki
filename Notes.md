@@ -1,3 +1,9 @@
+**Algorithms**
+
+* An algorithm that is simple to write and describe.
+* An algorithm that completes quickly (relative to the size of the problem).
+* An algorithm that uses a small amount of computer memory.
+
 **Programming constructs**
 
 Pertains to the basic elements, commands, and statements used in various programming languages

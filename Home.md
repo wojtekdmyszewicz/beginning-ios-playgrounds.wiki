@@ -6,4 +6,5 @@ Pertains to the basic elements, commands, and statements used in various program
 https://en.wikipedia.org/wiki/Category:Programming_constructs
 
 **Control flow**
+
 Boolean expressions can be used to execute different actions in our apps. Programmers refer to this as control flow.

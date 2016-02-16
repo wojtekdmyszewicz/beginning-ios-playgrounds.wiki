@@ -40,3 +40,7 @@ A struct (short for “structure”) is an object, like the Robot, that can enca
 **Objects**
 
 Objects are capable of encapsulating data (“what it is composed of”) and functionality (“how it operates”).
+
+**Operator overloading**
+
+http://www.raywenderlich.com/80818/operator-overloading-in-swift-tutorial

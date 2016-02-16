@@ -30,3 +30,7 @@ http://www.toptal.com/swift/from-objective-c-to-swift
 **Structs**
 
 A struct (short for “structure”) is an object, like the Robot, that can encapsulate data and functionality. However, objects like the Robot tend to have more functionality than structs, which tend to be used primarily to store data. In the Maze app, the Robot interacts with the Move structs to carry out its various functions. But, the Move struct doesn’t have any real functionality of its own.
+
+**Objects**
+
+Objects are capable of encapsulating data (“what it is composed of”) and functionality (“how it operates”).

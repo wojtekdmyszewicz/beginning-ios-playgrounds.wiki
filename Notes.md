@@ -9,6 +9,10 @@ Boolean expressions can be used to execute different actions in our apps. Progra
 
 If statements are a fundamental tool of control flow. We use if statements to check for a condition and then execute an action.
 
+> if wantTeddyBear && haveMoney {
+>     buyTeddyBear()
+> }
+
 **Diagrams**
 
 https://www.draw.io/

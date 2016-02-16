@@ -47,6 +47,6 @@ http://www.raywenderlich.com/80818/operator-overloading-in-swift-tutorial
 
 **Literal**
 
-Now you may be thinking... a literal sounds like a constant. But, they are different, and this great explanation from a Stack Overflow post makes that clear:
+Now you may be thinking... a literal sounds like a constant. But, they are different, and this great explanation from a [Stack Overflow](http://stackoverflow.com/questions/485119/what-does-the-word-literal-mean) post makes that clear:
 
 A literal is a value that is written exactly as it's meant to be interpreted. In contrast, a variable is a name that can represent different values during the execution of the program. And a constant is a name that represents the same value throughout a program. But a literal is not a name — it is the value itself.

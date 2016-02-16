@@ -9,6 +9,6 @@ https://en.wikipedia.org/wiki/Category:Programming_constructs
 
 Boolean expressions can be used to execute different actions in our apps. Programmers refer to this as control flow.
 
-**diagrams**
+**Diagrams**
 
 https://www.draw.io/

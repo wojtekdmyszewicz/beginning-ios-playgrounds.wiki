@@ -13,7 +13,7 @@ https://en.wikipedia.org/wiki/Category:Programming_constructs
 
 Boolean expressions can be used to execute different actions in our apps. Programmers refer to this as control flow.
 
-If statements are a fundamental tool of control flow. We use if statements to check for a condition and then execute an action. '> Branching'
+If statements are a fundamental tool of control flow. We use if statements to check for a condition and then execute an action. > Branching
 
 > if wantTeddyBear && haveMoney {
 >     buyTeddyBear()
